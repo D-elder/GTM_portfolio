@@ -1,0 +1,153 @@
+.caseStudy {
+    padding: var(--space-20) 0;
+}
+
+.content {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-8);
+    transition: color var(--transition-fast);
+}
+
+.backLink:hover {
+    color: var(--color-accent);
+}
+
+.header {
+    margin-bottom: var(--space-12);
+}
+
+.category {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    font-weight: 500;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wide);
+    margin-bottom: var(--space-4);
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: var(--text-5xl);
+    font-weight: 400;
+    margin-bottom: var(--space-6);
+    line-height: var(--leading-tight);
+}
+
+.subtitle {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+}
+
+/* Stats Grid */
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+    margin: var(--space-12) 0;
+    padding: var(--space-8) 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.statLabel {
+    font-size: var(--text-xs);
+    font-weight: 500;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+}
+
+.statValue {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: 400;
+    color: var(--color-text-primary);
+}
+
+.impactList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.impactItem {
+    font-size: var(--text-sm);
+    color: var(--color-text-primary);
+    display: flex;
+    gap: var(--space-2);
+}
+
+.impactItem::before {
+    content: '✓';
+    color: var(--color-accent);
+}
+
+/* Tech Stack */
+.techSection {
+    margin-bottom: var(--space-16);
+}
+
+.techList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.techTag {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    padding: var(--space-1) var(--space-3);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+/* Main Content */
+.section {
+    margin-bottom: var(--space-16);
+}
+
+.sectionTitle {
+    font-family: var(--font-serif);
+    font-size: var(--text-2xl);
+    font-weight: 400;
+    margin-bottom: var(--space-6);
+}
+
+.sectionContent {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+    color: var(--color-text-secondary);
+}
+
+.sectionContent p {
+    margin-bottom: var(--space-6);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: var(--text-4xl);
+    }
+
+    .statsGrid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
